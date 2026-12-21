@@ -1,0 +1,654 @@
+{
+  "head" : {
+    "vars" : [ "item", "label", "type", "typeLabel", "coord", "sect", "sectLabel", "part", "partLabel", "ord", "enwiki", "jawiki" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "type" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5393308"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q134736160"
+      },
+      "label" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "光正寺"
+      },
+      "coord" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(139.110016 35.972115)"
+      },
+      "typeLabel" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "仏教寺院"
+      }
+    }, {
+      "type" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5393308"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q134736173"
+      },
+      "label" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "龍源寺"
+      },
+      "typeLabel" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "仏教寺院"
+      }
+    }, {
+      "type" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5393308"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q134736596"
+      },
+      "label" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "大忠院"
+      },
+      "coord" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(139.11441 35.98056)"
+      },
+      "typeLabel" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "仏教寺院"
+      }
+    }, {
+      "type" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5393308"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q134736597"
+      },
+      "label" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "長興寺"
+      },
+      "coord" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(139.108278 35.999019)"
+      },
+      "typeLabel" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "仏教寺院"
+      }
+    }, {
+      "type" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5393308"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q134736799"
+      },
+      "label" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "東養寺"
+      },
+      "coord" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(139.098389 36.000591)"
+      },
+      "typeLabel" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "仏教寺院"
+      }
+    }, {
+      "type" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5393308"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q134736802"
+      },
+      "label" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "茂林寺"
+      },
+      "typeLabel" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "仏教寺院"
+      }
+    }, {
+      "type" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5393308"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q134736969"
+      },
+      "label" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "東林寺"
+      },
+      "coord" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(139.093323 35.985359)"
+      },
+      "typeLabel" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "仏教寺院"
+      }
+    }, {
+      "type" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q845945"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q134886587"
+      },
+      "label" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "御嶽神社"
+      },
+      "coord" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(139.108948 35.973915)"
+      },
+      "typeLabel" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "神社"
+      }
+    }, {
+      "type" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11488964"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q134886587"
+      },
+      "label" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "御嶽神社"
+      },
+      "coord" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(139.108948 35.973915)"
+      },
+      "typeLabel" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "御嶽神社"
+      }
+    }, {
+      "type" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q134987077"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q134886742"
+      },
+      "label" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "白鬚神社"
+      },
+      "typeLabel" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "白鬚神社"
+      }
+    }, {
+      "type" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q845945"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q134886742"
+      },
+      "label" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "白鬚神社"
+      },
+      "typeLabel" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "神社"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q28690466"
+      },
+      "jawiki" : {
+        "type" : "uri",
+        "value" : "https://ja.wikipedia.org/wiki/%E6%84%9B%E5%AE%95%E7%A5%9E%E7%A4%BE_(%E6%A8%AA%E7%80%AC%E7%94%BA)"
+      },
+      "type" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q125313404"
+      },
+      "label" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "愛宕神社"
+      },
+      "coord" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(139.09574 35.983194)"
+      },
+      "typeLabel" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "愛宕神社"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q28690466"
+      },
+      "jawiki" : {
+        "type" : "uri",
+        "value" : "https://ja.wikipedia.org/wiki/%E6%84%9B%E5%AE%95%E7%A5%9E%E7%A4%BE_(%E6%A8%AA%E7%80%AC%E7%94%BA)"
+      },
+      "type" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q845945"
+      },
+      "label" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "愛宕神社"
+      },
+      "coord" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(139.09574 35.983194)"
+      },
+      "typeLabel" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "神社"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q41692641"
+      },
+      "jawiki" : {
+        "type" : "uri",
+        "value" : "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%85%88%E5%AF%BA_(%E5%9F%BC%E7%8E%89%E7%9C%8C%E6%A8%AA%E7%80%AC%E7%94%BA)"
+      },
+      "type" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5393308"
+      },
+      "label" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "大慈寺"
+      },
+      "coord" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(139.09575 35.997167)"
+      },
+      "typeLabel" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "仏教寺院"
+      },
+      "part" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11596109"
+      },
+      "ord" : {
+        "type" : "literal",
+        "value" : "10"
+      },
+      "sect" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q749085"
+      },
+      "sectLabel" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "曹洞宗"
+      },
+      "partLabel" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "秩父札所三十四観音霊場"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q110832813"
+      },
+      "jawiki" : {
+        "type" : "uri",
+        "value" : "https://ja.wikipedia.org/wiki/%E8%AA%9E%E6%AD%8C%E5%A0%82"
+      },
+      "type" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5393308"
+      },
+      "label" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "語歌堂"
+      },
+      "coord" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(139.106 35.998805555)"
+      },
+      "typeLabel" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "仏教寺院"
+      },
+      "part" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q134736597"
+      },
+      "sect" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q126509708"
+      },
+      "sectLabel" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "臨済宗南禅寺派"
+      },
+      "partLabel" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "長興寺"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q110832813"
+      },
+      "jawiki" : {
+        "type" : "uri",
+        "value" : "https://ja.wikipedia.org/wiki/%E8%AA%9E%E6%AD%8C%E5%A0%82"
+      },
+      "type" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5393308"
+      },
+      "label" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "語歌堂"
+      },
+      "coord" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(139.106 35.998805555)"
+      },
+      "typeLabel" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "仏教寺院"
+      },
+      "part" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11596109"
+      },
+      "ord" : {
+        "type" : "literal",
+        "value" : "5"
+      },
+      "sect" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q126509708"
+      },
+      "sectLabel" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "臨済宗南禅寺派"
+      },
+      "partLabel" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "秩父札所三十四観音霊場"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q112274737"
+      },
+      "jawiki" : {
+        "type" : "uri",
+        "value" : "https://ja.wikipedia.org/wiki/%E8%A5%BF%E5%96%84%E5%AF%BA_(%E5%9F%BC%E7%8E%89%E7%9C%8C%E6%A8%AA%E7%80%AC%E7%94%BA)"
+      },
+      "type" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5393308"
+      },
+      "label" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "西善寺"
+      },
+      "coord" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(139.108694444 35.973055555)"
+      },
+      "typeLabel" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "仏教寺院"
+      },
+      "part" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11596109"
+      },
+      "ord" : {
+        "type" : "literal",
+        "value" : "8"
+      },
+      "sect" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q126509708"
+      },
+      "sectLabel" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "臨済宗南禅寺派"
+      },
+      "partLabel" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "秩父札所三十四観音霊場"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q113864207"
+      },
+      "jawiki" : {
+        "type" : "uri",
+        "value" : "https://ja.wikipedia.org/wiki/%E5%8D%9C%E9%9B%B2%E5%AF%BA"
+      },
+      "type" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5393308"
+      },
+      "label" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "卜雲寺"
+      },
+      "coord" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(139.11425 35.983694444)"
+      },
+      "typeLabel" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "仏教寺院"
+      },
+      "part" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11596109"
+      },
+      "ord" : {
+        "type" : "literal",
+        "value" : "6"
+      },
+      "sect" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q749085"
+      },
+      "sectLabel" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "曹洞宗"
+      },
+      "partLabel" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "秩父札所三十四観音霊場"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q113989934"
+      },
+      "jawiki" : {
+        "type" : "uri",
+        "value" : "https://ja.wikipedia.org/wiki/%E6%B3%95%E9%95%B7%E5%AF%BA"
+      },
+      "type" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5393308"
+      },
+      "label" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "法長寺"
+      },
+      "coord" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(139.107888888 35.983833333)"
+      },
+      "typeLabel" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "仏教寺院"
+      },
+      "part" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11596109"
+      },
+      "ord" : {
+        "type" : "literal",
+        "value" : "7"
+      },
+      "sect" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q749085"
+      },
+      "sectLabel" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "曹洞宗"
+      },
+      "partLabel" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "秩父札所三十四観音霊場"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q134571586"
+      },
+      "jawiki" : {
+        "type" : "uri",
+        "value" : "https://ja.wikipedia.org/wiki/%E6%98%8E%E6%99%BA%E5%AF%BA"
+      },
+      "type" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5393308"
+      },
+      "label" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "明智寺"
+      },
+      "coord" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(139.102805555 35.984083333)"
+      },
+      "typeLabel" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "仏教寺院"
+      },
+      "part" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11596109"
+      },
+      "ord" : {
+        "type" : "literal",
+        "value" : "9"
+      },
+      "sect" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q126509708"
+      },
+      "sectLabel" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "臨済宗南禅寺派"
+      },
+      "partLabel" : {
+        "xml:lang" : "ja",
+        "type" : "literal",
+        "value" : "秩父札所三十四観音霊場"
+      }
+    } ]
+  }
+}

@@ -1,0 +1,10 @@
+﻿SELECT ?item ?label ?type ?typeLabel ?coord ?sect ?sectLabel ?part ?partLabel ?ord ?enwiki ?jawiki WHERE {
+  ?item wdt:P131 wd:Q1345277 ; wdt:P31 ?type .
+  ?type wdt:P279* ?super . VALUES ?super { wd:Q160742 wd:Q845945 wd:Q5393308 }
+  OPTIONAL { ?item wdt:P625 ?coord }
+  OPTIONAL { ?item wdt:P140 ?sect }
+  OPTIONAL { ?item p:P361 ?st . ?st ps:P361 ?part . OPTIONAL { ?st pq:P1545 ?ord } }
+  OPTIONAL { ?jawiki schema:about ?item ; schema:isPartOf <https://ja.wikipedia.org/> }
+  ?item rdfs:label ?label FILTER(lang(?label)="ja")
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "ja,en". }
+}

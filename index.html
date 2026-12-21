@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>横瀬の札所はどこに建つ？ | YOKOZE Atlas 2026 MORIGAWA 流域マップ</title>
+  <meta name="description" content="埼玉県横瀬町の寺社が、里（田畑・集落）と山（森林）のどこに建っているかを、国土数値情報の土地利用細分メッシュ（1976年・2021年）で調べるウェブマップ">
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@^5/dist/maplibre-gl.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <aside id="panel">
+    <header class="hero">
+      <p class="eyebrow">YOKOZE Atlas 2026 ／ MORIGAWA 流域マップ</p>
+      <h1>横瀬の札所は<br>どこに建つ？</h1>
+      <p class="lead">お寺は<b>里</b>（田畑・集落）と<b>山</b>（森林）の境目に建つと言われます。平らな土地は田畑に使い、川があふれる谷底を避け、背後に山を負う山すそが選ばれやすかったからです。</p>
+      <p class="lead">では、横瀬川流域の寺社も境目に建っているのか。寺社の周り半径300mの土地利用を、100mメッシュで数えて確かめました。</p>
+    </header>
+
+    <section class="card" id="result">
+      <h2>周り300mの森林率 <span class="yr-tag" data-yr></span></h2>
+      <div id="bars"></div>
+      <p class="finding" id="finding"></p>
+      <p class="note">森林率 <span class="dot p-sato"></span>20%未満＝里　<span class="dot p-edge"></span>20〜60%＝境目　<span class="dot p-mount"></span>60%以上＝山</p>
+    </section>
+
+    <section class="card">
+      <div class="row-between">
+        <h2>寺社 <span class="yr-tag" data-yr></span></h2>
+        <button id="story" class="btn">▶ 札所5→10番をめぐる</button>
+      </div>
+      <ul id="list"></ul>
+    </section>
+
+    <details class="card">
+      <summary>データ・出典・注意点</summary>
+      <ul class="downloads">
+        <li><a href="data/YOKOZEatlas2026_morigawa_temples_v0.2.0.geojson" download>寺社ポイント＋集計（GeoJSON）</a> ／ <a href="data/YOKOZEatlas2026_morigawa_temples_v0.2.0.csv" download>CSV</a></li>
+        <li><a href="data/YOKOZEatlas2026_morigawa_landuse100m_2021_v0.2.0.geojson" download>土地利用 2021年（GeoJSON）</a></li>
+        <li><a href="data/YOKOZEatlas2026_morigawa_landuse100m_1976_v0.2.0.geojson" download>土地利用 1976年（GeoJSON）</a></li>
+        <li><a href="data/YOKOZEatlas2026_morigawa_temples_summary_v0.2.0.json" download>集計サマリー（JSON）</a></li>
+      </ul>
+      <p class="note">・両年度の分類をそろえるため、土地利用を7分類にまとめています（1976年の「建物用地A・B」は建物用地、「畑・果樹園・桑畑など」は畑などに含めました）。<br>
+        ・1976年度版は旧日本測地系のメッシュを、国土地理院の近似式で今の測地系に変換して重ねています。<br>
+        ・土地利用は1976年と2021年の様子で、寺社が建った当時のものではありません。<br>
+        <span id="nocoord"></span></p>
+      <p class="note">出典：「国土数値情報（土地利用細分メッシュデータ 2021年度・1976年度）」（国土交通省）を加工して作成／寺社の位置・札所番号・宗派：Wikidata（CC0）／流域界・町境界：<a href="https://github.com/furuhashilab/YOKOZEatlas2026">YOKOZE Atlas 2026</a>（CC0）／背景：地理院タイル<br>
+        このマップのデータは <a href="https://creativecommons.org/licenses/by/4.0/deed.ja">CC BY 4.0</a> で公開しています。</p>
+    </details>
+  </aside>
+
+  <main id="map">
+    <div id="yearbar" role="group" aria-label="土地利用の年を切り替え">
+      <span class="yb-label">土地利用の年</span>
+      <div class="yb-track">
+        <span class="yb-knob"></span>
+        <button type="button" data-year="1976">1976</button>
+        <button type="button" data-year="2021">2021</button>
+      </div>
+    </div>
+    <div id="legend">
+      <div class="lg-head">
+        <span>土地利用（<span data-yr-num></span>年）</span>
+        <label><input type="checkbox" id="luToggle" checked> 表示</label>
+      </div>
+      <div id="lg-items"></div>
+      <div class="lg-ws"><i></i>横瀬川流域界</div>
+    </div>
+  </main>
+
+  <script src="https://unpkg.com/maplibre-gl@^5/dist/maplibre-gl.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

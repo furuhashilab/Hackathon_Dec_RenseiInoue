@@ -1,0 +1,47 @@
+{
+    "title":  "横瀬の札所はどこに建つ？ 集計サマリー",
+    "version":  "v0.2.0",
+    "radius_m":  300,
+    "classification":  {
+                           "山の寺社":  "半径300m内の森林率 60%以上",
+                           "境目の寺社":  "20%以上60%未満",
+                           "里の寺社":  "20%未満"
+                       },
+    "baseline_description":  "横瀬町内の建物用地メッシュそれぞれについて、半径300m内の森林率",
+    "temples_count":  11,
+    "fudasho_count":  6,
+    "non_fudasho_temples_count":  5,
+    "years":  {
+                  "2021":  {
+                               "temples_forest_pct_mean":  28.4,
+                               "fudasho_forest_pct_mean":  17.2,
+                               "non_fudasho_temples_forest_pct_mean":  41.8,
+                               "baseline_town_buildings":  {
+                                                               "n":  309,
+                                                               "mean":  25,
+                                                               "median":  19.4
+                                                           }
+                           },
+                  "1976":  {
+                               "temples_forest_pct_mean":  28.7,
+                               "fudasho_forest_pct_mean":  16.5,
+                               "non_fudasho_temples_forest_pct_mean":  43.3,
+                               "baseline_town_buildings":  {
+                                                               "n":  113,
+                                                               "mean":  18.5,
+                                                               "median":  9.7
+                                                           }
+                           }
+              },
+    "no_coordinates_in_wikidata":  [
+                                       "龍源寺（Q134736173）",
+                                       "茂林寺（Q134736802）",
+                                       "白鬚神社（Q134886742）"
+                                   ],
+    "sources":  [
+                    "国土数値情報（土地利用細分メッシュデータ 2021年度・1976年度）国土交通省 を加工して作成",
+                    "Wikidata（CC0）",
+                    "YOKOZE Atlas 2026 流域界・町境界（CC0）"
+                ],
+    "generated":  "2026-12-22"
+}

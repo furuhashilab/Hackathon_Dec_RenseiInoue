@@ -1,0 +1,171 @@
+:root {
+  --ink: #23201c;
+  --muted: #6b645b;
+  --paper: #faf7f1;
+  --card: #ffffff;
+  --line: #e6dfd3;
+  --accent: #8c2f1b;
+  --mount: #1f6b3a;
+  --edge: #e08a00;
+  --sato: #7a3fa0;
+  --panel-w: 360px;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body {
+  font-family: "Hiragino Sans", "Noto Sans JP", "Yu Gothic UI", "Meiryo", sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  display: flex;
+}
+
+/* ---------- パネル ---------- */
+#panel {
+  width: var(--panel-w);
+  height: 100vh;
+  overflow-y: auto;
+  padding: 18px 16px 28px;
+  border-right: 1px solid var(--line);
+  z-index: 2;
+}
+#map { flex: 1; height: 100vh; position: relative; }
+
+.hero h1 {
+  font-family: "Hiragino Mincho ProN", "Noto Serif JP", "Yu Mincho", serif;
+  font-size: 30px; line-height: 1.25; margin: 4px 0 10px;
+  color: var(--accent); letter-spacing: 0.04em;
+}
+.eyebrow { font-size: 11px; color: var(--muted); margin: 0; letter-spacing: 0.06em; }
+.lead { font-size: 13.5px; line-height: 1.75; margin: 0 0 10px; }
+.hero { margin-bottom: 14px; }
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 12px 14px;
+  margin-bottom: 12px;
+}
+.card h2 { font-size: 14px; margin: 0 0 8px; }
+.note { font-size: 11.5px; color: var(--muted); line-height: 1.7; margin: 8px 0 0; }
+.row-between { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.yr-tag { font-size: 11px; font-weight: 600; color: #fff; background: var(--accent); border-radius: 999px; padding: 1px 8px; margin-left: 4px; vertical-align: 1px; }
+
+/* 比較バー */
+.bar-row { display: grid; grid-template-columns: 104px 1fr 46px; align-items: center; gap: 8px; margin: 7px 0; font-size: 12.5px; }
+.bar-row small { display: block; color: var(--muted); font-size: 10.5px; }
+.bar-track { background: #f0ebe2; border-radius: 4px; height: 14px; overflow: hidden; }
+.bar-fill { height: 100%; border-radius: 4px; transition: width .5s ease; }
+.bar-fill.fudasho { background: var(--sato); }
+.bar-fill.other { background: var(--edge); }
+.bar-fill.base { background: #9a9187; }
+.bar-val { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+.finding { font-size: 13px; line-height: 1.75; margin: 10px 0 0; padding: 8px 10px; background: #fbf3e6; border-left: 3px solid var(--edge); border-radius: 4px; }
+.dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; vertical-align: 0; margin-right: 2px; }
+.dot.p-mount { background: var(--mount); } .dot.p-edge { background: var(--edge); } .dot.p-sato { background: var(--sato); }
+
+/* リスト */
+#list { list-style: none; padding: 0; margin: 6px 0 0; }
+#list li {
+  display: grid; grid-template-columns: 30px 1fr auto; align-items: center; gap: 8px;
+  padding: 5px 4px; border-bottom: 1px dashed var(--line); cursor: pointer; font-size: 13px;
+}
+#list li:last-child { border-bottom: 0; }
+#list li:hover, #list li.active { background: #fbf3e6; }
+#list .pct { white-space: nowrap; text-align: right; font-variant-numeric: tabular-nums; font-size: 12px; color: var(--muted); }
+
+.badge {
+  width: 26px; height: 26px; border-radius: 50%;
+  display: inline-flex; align-items: center; justify-content: center;
+  color: #fff; font-weight: 700; font-size: 12px;
+  border: 2px solid #fff; box-shadow: 0 0 0 1.5px rgba(0,0,0,.25);
+  transition: background-color .4s;
+}
+.badge.shrine { border-radius: 6px; }
+.p-mount { background: var(--mount); }
+.p-edge { background: var(--edge); }
+.p-sato { background: var(--sato); }
+
+.btn {
+  font: inherit; font-size: 12px; border: 1px solid var(--accent); color: var(--accent); background: #fff;
+  border-radius: 999px; padding: 4px 10px; cursor: pointer; white-space: nowrap;
+}
+.btn.on { background: var(--accent); color: #fff; }
+
+details.card summary { font-size: 13px; font-weight: 600; cursor: pointer; }
+.downloads { padding-left: 18px; margin: 10px 0 0; font-size: 12.5px; line-height: 1.9; }
+details a { color: var(--accent); }
+
+/* ---------- 年の切り替えバー ---------- */
+#yearbar {
+  position: absolute; top: 14px; left: 50%; transform: translateX(-50%); z-index: 3;
+  display: flex; align-items: center; gap: 10px;
+  background: rgba(255,255,255,.95); border: 1px solid var(--line); border-radius: 999px;
+  padding: 6px 8px 6px 16px; box-shadow: 0 2px 10px rgba(0,0,0,.15);
+}
+.yb-label { font-size: 12px; color: var(--muted); white-space: nowrap; }
+.yb-track { position: relative; display: grid; grid-template-columns: 1fr 1fr; background: #f0ebe2; border-radius: 999px; padding: 3px; }
+.yb-track button {
+  position: relative; z-index: 1; font: inherit; font-weight: 700; font-size: 16px; letter-spacing: .04em;
+  border: 0; background: transparent; color: var(--muted); padding: 6px 22px; border-radius: 999px; cursor: pointer;
+  transition: color .3s;
+}
+.yb-track button.on { color: #fff; }
+.yb-knob {
+  position: absolute; top: 3px; bottom: 3px; left: 3px; width: calc(50% - 3px);
+  background: var(--accent); border-radius: 999px; transition: transform .35s ease;
+}
+.yb-track.y2021 .yb-knob { transform: translateX(100%); }
+
+/* ---------- 凡例 ---------- */
+#legend {
+  position: absolute; left: 12px; bottom: 28px; z-index: 3;
+  background: rgba(255,255,255,.95); border: 1px solid var(--line); border-radius: 10px;
+  padding: 8px 10px; font-size: 11.5px; box-shadow: 0 2px 8px rgba(0,0,0,.12); min-width: 168px;
+}
+.lg-head { display: flex; justify-content: space-between; gap: 10px; font-weight: 600; margin-bottom: 5px; }
+.lg-head label { font-weight: 400; cursor: pointer; }
+#lg-items { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 10px; }
+#lg-items i, .lg-ws i { display: inline-block; width: 11px; height: 11px; border-radius: 2px; margin-right: 4px; vertical-align: -1px; }
+.lg-ws { margin-top: 5px; }
+.lg-ws i { height: 3px; width: 16px; background: #1565c0; vertical-align: 3px; border-radius: 0; }
+
+/* ---------- 地図上のマーカー ---------- */
+.marker { display: flex; align-items: center; gap: 4px; cursor: pointer; }
+.marker .badge { width: 28px; height: 28px; font-size: 13px; }
+.marker .label {
+  background: rgba(255,255,255,.92); border-radius: 4px; padding: 1px 6px;
+  font-size: 12px; font-weight: 600; white-space: nowrap; box-shadow: 0 1px 3px rgba(0,0,0,.2);
+}
+.marker:hover, .marker.active { z-index: 5; }
+.marker.active .badge { transform: scale(1.2); }
+#map.hide-labels .marker .label { display: none; }
+#map.hide-labels .marker:hover .label,
+#map.hide-labels .marker.active .label { display: inline-block; }
+
+/* ---------- ポップアップ ---------- */
+.maplibregl-popup-content { border-radius: 10px; padding: 12px 14px; min-width: 240px; font-family: inherit; }
+.pop h3 { margin: 0 0 2px; font-size: 16px; }
+.pop .meta { font-size: 11.5px; color: var(--muted); margin-bottom: 8px; }
+.chip { display: inline-block; font-size: 11px; padding: 1px 8px; border-radius: 999px; color: #fff; }
+.stack { display: flex; height: 14px; border-radius: 4px; overflow: hidden; margin: 4px 0; }
+.stack span { height: 100%; }
+.pop table { width: 100%; font-size: 12px; border-collapse: collapse; margin-top: 6px; }
+.pop th { font-weight: 400; color: var(--muted); text-align: right; font-size: 11px; }
+.pop th:first-child, .pop td:first-child { text-align: left; }
+.pop td { padding: 2px 0; text-align: right; font-variant-numeric: tabular-nums; }
+.pop td i { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 4px; }
+.pop .cur { font-weight: 700; }
+.pop .links { margin-top: 8px; font-size: 12px; }
+.pop .links a { color: var(--accent); margin-right: 10px; }
+
+@media (max-width: 760px) {
+  body { flex-direction: column-reverse; }
+  #panel { width: 100%; height: 44vh; border-right: 0; border-top: 1px solid var(--line); }
+  #map { height: 56vh; flex: none; }
+  .hero h1 { font-size: 24px; }
+  .hero h1 br { display: none; }
+  #legend { display: none; }
+  .yb-label { display: none; }
+}
